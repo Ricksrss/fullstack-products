@@ -1,0 +1,66 @@
+# --- SO / Editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# --- Logs & temporários ---
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+logs/
+tmp/
+temp/
+.eslintcache
+
+# --- Node / Monorepo ---
+node_modules/
+api/node_modules/
+web/node_modules/
+*.tsbuildinfo
+
+# --- Builds / caches ---
+dist/
+api/dist/
+web/dist/
+.vite/
+web/.vite/
+
+# --- Env (não subir segredos) ---
+.env
+.env.*
+!.env.example
+api/.env
+api/.env.*
+!api/.env.example
+web/.env
+web/.env.*
+!web/.env.example
+
+# --- Prisma ---
+# (Se você estiver usando SQLite no dev)
+api/prisma/dev.db
+api/prisma/dev.db-journal
+# Atenção: NÃO ignore as migrações!
+# mantenha api/prisma/migrations versionado
+
+# --- Docker ---
+# Se criar overrides locais
+docker-compose.override.yml
+# (Volumes nomeados do compose não viram arquivos no repo)
+
+# --- Windows / macOS extras ---
+$RECYCLE.BIN/
+*.lnk
+._*
+.Spotlight-V100
+.Trashes
+
+# --- Opcional: se você copiar o build do front para dentro da API ---
+# (conforme a dica de servir estático pelo Express)
+api/public/
